@@ -2,6 +2,8 @@
 
 Student in India. I spend most of my time on security: red-teaming LLM apps, detecting intrusions and ransomware, and poking at how satellites and flight computers can be fooled. When I find a bug in a tool I use, I try to send the fix upstream.
 
+🏆 **Multiple-time hackathon winner, including international.**
+
 ### Projects
 
 | | |
@@ -13,7 +15,7 @@ Student in India. I spend most of my time on security: red-teaming LLM apps, det
 | **[PRANA](https://github.com/DearMoon50/Prana)** <br/>![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) | Heat and air-quality risk scoring, Flutter app on a FastAPI backend. |
 
 > [!IMPORTANT]
-> **＋ Secret quantum machines** — in the works. Stay tuned.
+> **＋ Secret quantum machines**: built, and kept private.
 
 <sub>…and more on my <a href="https://github.com/DearMoon50?tab=repositories">repositories</a> page.</sub>
 

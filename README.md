@@ -12,7 +12,7 @@ Student in India. I spend most of my time on security: red-teaming LLM apps, det
 | **[SHIELD](https://github.com/DearMoon50/SHIELD)** <br/>![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) | Android ransomware detection from file-system behaviour. |
 | **[PRANA](https://github.com/DearMoon50/Prana)** <br/>![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) | Heat and air-quality risk scoring, Flutter app on a FastAPI backend. |
 
-<sub>…and more on my <a href="https://github.com/DearMoon50?tab=repositories">repositories</a> page.</sub>
+<sub>…and more on my <a href="https://github.com/DearMoon50?tab=repositories">repositories</a> page, plus some secret quantum machines in the works.</sub>
 
 ### Upstream
 

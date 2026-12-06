@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 110" width="800" height="110" role="img" aria-label="DearMoon — security, mostly">
+  <style>
+    .name { font: 600 44px Georgia, 'Times New Roman', serif; fill: #4493f8; }
+    .sub { font: 15px 'JetBrains Mono', Consolas, 'Courier New', monospace; fill: #7d8590; }
+    .rule { stroke: url(#r); stroke-dasharray: 800; stroke-dashoffset: 800; animation: draw 1.4s ease-in-out .5s forwards; }
+    @keyframes in { to { opacity: 1; } }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+  </style>
+  <defs><linearGradient id="r" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="800" y2="0"><stop offset="0" stop-color="#4493f8"/><stop offset=".5" stop-color="#8957e5"/><stop offset="1" stop-color="#8957e5" stop-opacity="0"/></linearGradient></defs>
+  <text class="name" x="0" y="50">DearMoon</text>
+  <line class="rule" x1="0" y1="72" x2="800"  y2="72" stroke-width="2"/>
+  <text class="sub" x="0" y="100">security · open source · things that break</text>
+</svg>
